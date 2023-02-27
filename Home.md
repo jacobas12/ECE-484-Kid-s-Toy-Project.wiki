@@ -1,0 +1,2 @@
+Welcome to the ECE-484-Kid-s-Toy-Project wiki!
+My project proposal is to create an RC car using my Arduino and a servo motor and wheel encoders to measure distance and speed. An LCD screen will display the distance traveled and the average velocity.
