@@ -20,7 +20,7 @@ The initial direction of this report was to create an RC car with a speed monito
 
 The car frame, wheels, motors, and half-bridge driver were purchased from a DIY car kit on Amazon. The motors have two connections to them for power and ground. The half-bridge driver takes in four different control signals to operate the two sets of wheels. In this case, two wheels are connected to each half bridge, giving control of each side of the car. The link to the kit purchased can be seen below.
 
-Amazon DIY Arduino car kit: 
+Amazon DIY Arduino car kit: https://www.amazon.com/dp/B01LYZDP9U?psc=1&ref=ppx_yo2ov_dt_b_product_details
 
 An Arduino Uno and a Relay Shield were used as onboard control of the RC car. A 6 AA battery pack was used to power the car and it's components. The arduino receives signals from a transceiver, processes the information, and controls the wheels of the car based on that information. The relay shield is mounted on top of the arduino. It is used to protect the Arduino from the amount of power from the onboard battery power, as well as provide easier pin connections and common grounding to the circuitry. 
 
